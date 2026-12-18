@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tienda de repuestos</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <header class="cabecera">
+    <div class="marca">
+      <img src="assets/logo.svg" alt="" width="44" height="44">
+      <h1>Tienda de repuestos</h1>
+    </div>
+    <button id="btn-reiniciar" type="button" class="secundario">Restablecer tienda</button>
+  </header>
+
+  <main class="layout">
+    <section class="catalogo" aria-labelledby="titulo-catalogo">
+      <h2 id="titulo-catalogo">Catálogo</h2>
+      <p id="estado" class="estado" role="status" aria-live="polite"></p>
+      <div class="filtros">
+        <input id="buscador" type="search" placeholder="Buscar por nombre" aria-label="Buscar por nombre">
+        <select id="filtro-categoria" aria-label="Filtrar por categoría"></select>
+        <input id="precio-maximo" type="number" min="1" placeholder="Precio máximo" aria-label="Precio máximo">
+      </div>
+      <div id="lista-productos" class="grilla"></div>
+    </section>
+
+    <aside class="carrito" aria-labelledby="titulo-carrito">
+      <h2 id="titulo-carrito">Tu carrito</h2>
+      <ul id="lista-carrito" class="lista-carrito"></ul>
+      <dl class="totales">
+        <dt>Subtotal</dt><dd id="subtotal">$0</dd>
+        <dt>IVA (21%)</dt><dd id="iva">$0</dd>
+        <dt class="total">Total</dt><dd id="total" class="total">$0</dd>
+      </dl>
+      <button id="btn-finalizar" type="button">Finalizar compra</button>
+      <button id="btn-vaciar" type="button" class="secundario">Vaciar carrito</button>
+    </aside>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.all.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
